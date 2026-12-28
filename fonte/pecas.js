@@ -1,13 +1,13 @@
 import * as T from 'three';import D from './dados.json';
 T.ColorManagement.enabled=false;
-export const N=3000,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),mix=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)};
+export const N=7500,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),mix=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*x*(x*(x*6-15)+10)};
 let sem=11;const rn=()=>(sem=(sem*16807)%2147483647)/2147483647;
 export const ALT=1.75/140; // altura dos prédios, um pouco exagerada
 /* dia de trabalho de exemplo: [hora final, atividade] 0 descanso, 1 outro trabalho, 2 direção, 3 pausa */
-export const DIA=[[5.5,0],[6,1],[11.5,2],[12,3],[16.5,2],[17,1],[24,0]];
+export const DIA=[[6,0],[6.25,1],[10.75,2],[11.5,3],[16,2],[16.25,1],[24,0]]; // UE 561/2006: 4h30 direção, pausa 45 min, 4h30, total 9h/dia
 export const ativ=h=>DIA.find(d=>h<d[0])||DIA[6];
 const CA=[[.26,.36,.62],[1,.66,.16],[.25,.88,.98],[.60,.46,1]];
-export const FONE={w:4.2,h:4.2*1661/768,c:36,l:78};
+export const FONE={w:4.2,h:4.2*1661/768,c:54,l:117};
 /* cada estado tem 4 linhas na textura: posição, tamanho, giro, cor (cor.w = dado extra) */
 export function pecas(telas){
   const E=5,tx=new Float32Array(N*E*4*4),q=new T.Quaternion(),e=new T.Euler(),v=new T.Vector3(),z=new T.Vector3(0,0,1);
@@ -20,7 +20,7 @@ export function pecas(telas){
     if(f<=6)H=[.10,.34,.62,.22][at]*(1-.05*f);else H=at===2?.45+.42*(.6+.4*on)*(1-(f-7)*.18):.05;
     const larg=2*Math.PI*r/A*.80;poe(1,i,[Math.sin(an)*r,H/2,Math.cos(an)*r],[larg,H,.215],q.setFromEuler(e.set(0,an,0)),[...CA[at],h])}
   // 2 globo
-  const G=D.g.length/3,Rg=4.1;for(let k=0;k<N;k++){const i=ord[k],m=k%G,lo=D.g[m*3]*Math.PI/180,la=D.g[m*3+1]*Math.PI/180,br=D.g[m*3+2];v.set(Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo));const H=br?.30:.10;q.setFromUnitVectors(z,v);const o=k<G?1:0;poe(2,i,v.clone().multiplyScalar(Rg+H/2).toArray(),[.115*o,.115*o,H*o],q,br?[.35,.95,1,1]:[.16,.42,.80,0])}
+  const G=D.g.length/3,Rg=4.1;for(let k=0;k<N;k++){const i=ord[k],m=k%G,lo=D.g[m*3]*Math.PI/180,la=D.g[m*3+1]*Math.PI/180,br=(D.g[m*3]>-12&&D.g[m*3]<33&&D.g[m*3+1]>35&&D.g[m*3+1]<72)?1:0;v.set(Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo));const H=br?.30:.10;q.setFromUnitVectors(z,v);const o=k<G?1:0;poe(2,i,v.clone().multiplyScalar(Rg+H/2).toArray(),[.115*o,.115*o,H*o],q,br?[.35,.95,1,1]:[.16,.42,.80,0])}
   // 3 anel de órbita
   for(let k=0;k<N;k++){const i=ord[k],an=rn()*6.2832,u=(rn()+rn()+rn())/1.5-1,r=5+u*.62,t=.05+rn()*.10;poe(3,i,[Math.sin(an)*r,(rn()-.5)*.22*(1-Math.abs(u)),Math.cos(an)*r],[t*(1+rn()*2.4),t*.55,t],q.setFromEuler(e.set(rn()*.3,an,rn()*.3)),[mix(.2,.45,rn()),mix(.6,.9,rn()),1,rn()])}
   // 4 tela do celular
