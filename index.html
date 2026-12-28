@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AVENTOR GPS — Rota de caminhão não é rota de carro</title>
-<meta name="description" content="O GPS feito só para caminhão na Europa: rota pela altura, pelo peso e pelo comprimento do veículo, mapas sem internet em 15 países, mais de 40 idiomas e o tempo de direção do tacógrafo ao vivo. Grátis durante o período de lançamento, para Android e tablet.">
+<meta name="description" content="O GPS feito só para caminhão na Europa: rota pela altura, pelo peso e pelo comprimento do veículo, mapas sem internet de mais de 200 países e territórios, mais de 40 idiomas e o tempo de direção do tacógrafo ao vivo. Grátis durante o período de lançamento, para Android e tablet.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#050b1a">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="AVENTOR GPS">
 <meta property="og:title" content="AVENTOR GPS — Rota de caminhão não é rota de carro">
-<meta property="og:description" content="Rota pela altura, pelo peso e pelo comprimento do seu caminhão. Mapas sem internet em 15 países, mais de 40 idiomas e o tempo de direção ao vivo. Grátis no lançamento.">
+<meta property="og:description" content="Rota pela altura, pelo peso e pelo comprimento do seu caminhão. Mapas sem internet de mais de 200 países e territórios, mais de 40 idiomas e o tempo de direção ao vivo. Grátis no lançamento.">
 <meta property="og:url" content="https://samucadf.github.io/aventor-gps-site/">
 <meta property="og:image" content="https://samucadf.github.io/aventor-gps-site/img/compartilhar.jpg">
 <meta property="og:image:width" content="1200">
@@ -415,7 +415,8 @@ section[id],.final{scroll-margin-top:62px}
 .bar .site-nav+.btn{margin-left:8px}
 @media(max-width:820px){.site-nav{display:none}.bar .site-nav+.btn{margin-left:auto}}
 .sub{color:var(--mut);font-size:1.05rem;margin-top:12px}
-.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.state.captura{top:3.2%;box-shadow:0 -60px 0 0 #1c2349}
+.fgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:32px}
 .fcard{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px;padding:20px;border-radius:20px;border:1px solid var(--line);background:rgba(13,28,58,.5);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s}
 .fcard:hover{border-color:rgba(94,231,255,.55);background:rgba(26,50,98,.6)}
 .fcard img{width:56px;height:56px;object-fit:contain;margin-bottom:10px}
@@ -474,7 +475,7 @@ section[id],.final{scroll-margin-top:62px}
           <button class="btn btn-primary btn-big" type="button" id="btn-usar">Mexer no app</button>
           <a class="btn btn-ghost btn-big" href="#comecar" data-baixar>Grátis no lançamento</a>
         </div>
-        <p class="stats-line"><b data-count="15">15</b> países &nbsp;·&nbsp; <b data-count="40" data-suffix="+">40+</b> idiomas &nbsp;·&nbsp; <b data-count="12" data-suffix="+">12+</b> tipos de caminhão</p>
+        <p class="stats-line"><b data-count="200" data-suffix="+">200+</b> países e territórios &nbsp;·&nbsp; <b data-count="40" data-suffix="+">40+</b> idiomas &nbsp;·&nbsp; <b data-count="12" data-suffix="+">12+</b> tipos de caminhão</p>
       </div>
       <div class="phone-wrap" id="telefone">
         <div class="phone">
@@ -585,35 +586,45 @@ section[id],.final{scroll-margin-top:62px}
               <button class="hot" type="button" data-sheet="marcar" aria-label="Marcar na via" style="left:1%;bottom:1%;width:16%;height:8%;border-radius:14px"></button>
               <button class="hot" type="button" data-go="mapa" aria-label="Encerrar a navegação" style="right:1%;bottom:1%;width:15%;height:8%;border-radius:14px"></button>
             </div>
-            <div class="state" data-state="rota-e-mapa">
+            <div class="state captura" data-state="rota-e-mapa">
               <img class="full" src="img/tela-rota-e-mapa.webp" alt="Tela Rota e mapa: trânsito, preferências de rota, travessias e mapas offline" width="660" height="1428" loading="lazy">
               <button class="hot" type="button" data-back aria-label="Voltar ao menu" style="left:2%;top:1.2%;width:15%;height:6%;border-radius:14px"></button>
-              <button class="hot" type="button" data-toast="Trânsito: acidentes, filas, interdições e obras na rota." aria-label="Trânsito" style="left:4%;top:9%;width:92%;height:10%;border-radius:18px"></button>
-              <button class="hot" type="button" data-toast="Preferências: pedágios, balsa e a rota melhor para o seu caminhão." aria-label="Preferências de rota" style="left:4%;top:19%;width:92%;height:10%;border-radius:18px"></button>
-              <button class="hot" type="button" data-toast="Travessias: balsa, Eurotúnel e trem. Veja como funciona cada uma." aria-label="Travessias" style="left:4%;top:29%;width:92%;height:10%;border-radius:18px"></button>
-              <button class="hot" type="button" data-go="mapas-offline" aria-label="Mapas offline" style="left:4%;top:39%;width:92%;height:10%;border-radius:18px"></button>
+              <button class="hot" type="button" data-toast="Trânsito: acidentes, filas, interdições e obras na rota." aria-label="Trânsito" style="left:4%;top:9.2%;width:92%;height:8.3%;border-radius:18px"></button>
+              <button class="hot" type="button" data-toast="Preferências: pedágios, balsa e a rota melhor para o seu caminhão." aria-label="Preferências de rota" style="left:4%;top:17.5%;width:92%;height:8.3%;border-radius:18px"></button>
+              <button class="hot" type="button" data-toast="Travessias: balsa, Eurotúnel e trem. Veja como funciona cada uma." aria-label="Travessias" style="left:4%;top:25.8%;width:92%;height:8.3%;border-radius:18px"></button>
+              <button class="hot" type="button" data-go="mapas-offline" aria-label="Mapas offline" style="left:4%;top:34.1%;width:92%;height:8.3%;border-radius:18px"></button>
             </div>
-            <div class="state" data-state="mapas-offline">
-              <img class="full" src="img/tela-mapas-offline.webp" alt="Tela Mapas offline: baixar mapas para usar sem internet" width="660" height="1428" loading="lazy">
+            <div class="state captura" data-state="mapas-offline">
+              <img class="full" src="img/tela-mapas-offline.webp" alt="Tela Mapas offline: busca por Brasil com as cinco regiões para baixar" width="660" height="1428" loading="lazy">
               <button class="hot" type="button" data-back aria-label="Voltar" style="left:2%;top:1.2%;width:15%;height:6%;border-radius:14px"></button>
             </div>
-            <div class="state" data-state="perfil-veiculo">
+            <div class="state captura" data-state="perfil-veiculo">
               <img class="full" src="img/tela-veiculo.webp" alt="Tela Perfil do veículo: carreta de 5 eixos, 4 m de altura, 16,5 m, 40 t" width="660" height="1428" loading="lazy">
               <button class="hot" type="button" data-back aria-label="Voltar ao menu" style="left:2%;top:1.2%;width:15%;height:6%;border-radius:14px"></button>
             </div>
-            <div class="state" data-state="tacografo">
+            <div class="state captura" data-state="tacografo">
               <img class="full" src="img/tela-tacografo.webp" alt="Tela Tacógrafo: tempos das regras UE 561/2006, pausa de 45 minutos, direção do dia e da semana" width="660" height="1428" loading="lazy">
               <button class="hot" type="button" data-back aria-label="Voltar ao menu" style="left:2%;top:1.2%;width:15%;height:6%;border-radius:14px"></button>
-              <button class="hot" type="button" data-toast="Ajustes do tacógrafo: conectar ao DTCO por Bluetooth ou baixar o cartão por USB." aria-label="Ajustes do tacógrafo" style="left:4%;top:25.5%;width:92%;height:6.5%;border-radius:999px"></button>
-              <button class="hot" type="button" data-toast="Onde fazer a pausa: estacionamento e descanso ao longo da rota, antes de o limite chegar." aria-label="Onde fazer a pausa" style="left:4%;top:32.5%;width:92%;height:6.5%;border-radius:999px"></button>
+              <button class="hot" type="button" data-toast="Ajustes do tacógrafo: conectar ao DTCO por Bluetooth ou baixar o cartão por USB." aria-label="Ajustes do tacógrafo" style="left:3.4%;top:41.2%;width:45.6%;height:5.6%;border-radius:999px"></button>
+              <button class="hot" type="button" data-toast="Onde fazer a pausa: estacionamento e descanso ao longo da rota, antes de o limite chegar." aria-label="Onde fazer a pausa" style="left:51%;top:41.2%;width:45.6%;height:5.6%;border-radius:999px"></button>
             </div>
-            <div class="state" data-state="alertas">
+            <div class="state captura" data-state="alertas">
               <img class="full" src="img/tela-alertas.webp" alt="Tela Alertas e radares: alertas na via, radares e como avisar" width="660" height="1428" loading="lazy">
               <button class="hot" type="button" data-back aria-label="Voltar ao menu" style="left:2%;top:1.2%;width:15%;height:6%;border-radius:14px"></button>
             </div>
-            <div class="state" data-state="sos">
+            <div class="state captura" data-state="sos">
               <img class="full" src="img/tela-sos.webp" alt="Tela SOS e emergência do AVENTOR" width="660" height="1428" loading="lazy">
               <button class="hot" type="button" data-back aria-label="Voltar ao menu" style="left:2%;top:1.2%;width:15%;height:6%;border-radius:14px"></button>
+            </div>
+            <div class="state captura" data-state="acidente">
+              <img class="full" src="img/tela-acidente.webp" alt="Tela Acidente, o que fazer: passo a passo com as regras do país" width="660" height="1428" loading="lazy">
+              <button class="hot" type="button" data-back aria-label="Voltar ao menu" style="left:2%;top:1.2%;width:15%;height:6%;border-radius:14px"></button>
+            </div>
+            <div class="state captura" data-state="ajuda">
+              <img class="full" src="img/tela-ajuda.webp" alt="Tela Ajuda: Robô AVENTOR, acidente, frigorífico e as dúvidas mais pedidas" width="660" height="1428" loading="lazy">
+              <button class="hot" type="button" data-back aria-label="Voltar ao menu" style="left:2%;top:1.2%;width:15%;height:6%;border-radius:14px"></button>
+              <button class="hot" type="button" data-toast="Robô AVENTOR: pergunte sobre transporte e ele responde por escrito e em voz alta." aria-label="Perguntar ao robô" style="left:3.4%;top:8.9%;width:93.2%;height:16.3%;border-radius:18px"></button>
+              <button class="hot" type="button" data-go="acidente" aria-label="Acidente: o que fazer" style="left:3.4%;top:26.7%;width:93.2%;height:8.6%;border-radius:14px"></button>
             </div>
             <div class="state" data-state="viagem">
               <div class="app-screen">
@@ -630,9 +641,6 @@ section[id],.final{scroll-margin-top:62px}
                   </button>
                   <button class="menu-row" type="button" data-toast="Mensagens traduzidas: frases prontas e tradução livre para falar com a empresa.">
                     <img loading="lazy" src="img/mensagens.webp" alt=""><span class="mr-txt"><b>Mensagens traduzidas</b><span>Frases prontas e tradução livre</span></span><span class="chev">›</span>
-                  </button>
-                  <button class="menu-row" type="button" data-toast="Fronteiras: tempos de espera e o que muda de um país para o outro.">
-                    <img loading="lazy" src="img/fronteiras.webp" alt=""><span class="mr-txt"><b>Fronteiras</b><span>Esperas e regras por país</span></span><span class="chev">›</span>
                   </button>
                 </div>
               </div>
@@ -664,7 +672,7 @@ section[id],.final{scroll-margin-top:62px}
                   <div class="facts">
                     <div><b>Ganhos</b><span>Diárias, km e extras do período.</span></div>
                     <div><b>Gastos</b><span>Recibos com foto, guardados na hora.</span></div>
-                    <div><b>Fechamento do mês</b><span>Quanto entrou e quanto saiu, sem planilha.</span></div>
+                    <div><b>Por período</b><span>Quanto entrou e quanto saiu, sem planilha.</span></div>
                   </div>
                 </div>
               </div>
@@ -695,7 +703,7 @@ section[id],.final{scroll-margin-top:62px}
                 <div class="menu-group">Navegação</div>
                 <button class="menu-row" type="button" data-go="busca"><img loading="lazy" src="img/ic-buscar.webp" alt=""><span class="mr-txt"><b>Para onde?</b><span>Buscar destino e traçar a rota</span></span><span class="chev">›</span></button>
                 <button class="menu-row" type="button" data-go="rota-e-mapa"><img loading="lazy" src="img/ic-rota.webp" alt=""><span class="mr-txt"><b>Rota e mapa</b><span>Trânsito, travessias e mapas</span></span><span class="chev">›</span></button>
-                <button class="menu-row" type="button" data-go="mapas-offline"><img loading="lazy" src="img/ic-offline.webp" alt=""><span class="mr-txt"><b>Mapas sem internet</b><span>Baixe antes, em 15 países</span></span><span class="chev">›</span></button>
+                <button class="menu-row" type="button" data-go="mapas-offline"><img loading="lazy" src="img/ic-offline.webp" alt=""><span class="mr-txt"><b>Mapas sem internet</b><span>Mais de 200 países e territórios</span></span><span class="chev">›</span></button>
                 <div class="menu-group">Motorista e veículo</div>
                 <button class="menu-row" type="button" data-go="perfil-veiculo"><img loading="lazy" src="img/ic-veiculo.webp" alt=""><span class="mr-txt"><b>Perfil do veículo</b><span>Carreta 5 eixos · 4 m · 40 t</span></span><span class="chev">›</span></button>
                 <button class="menu-row" type="button" data-go="tacografo"><img loading="lazy" src="img/ic-tacografo.webp" alt=""><span class="mr-txt"><b>Tacógrafo</b><span>Toque para conectar ao DTCO</span></span><span class="chev">›</span></button>
@@ -707,7 +715,10 @@ section[id],.final{scroll-margin-top:62px}
                 <button class="menu-row" type="button" data-go="amigos"><img loading="lazy" src="img/ic-amigos.webp" alt=""><span class="mr-txt"><b>Amigos</b><span>Quem está na estrada com você</span></span><span class="chev">›</span></button>
                 <div class="menu-group">Segurança</div>
                 <button class="menu-row" type="button" data-go="sos"><img loading="lazy" src="img/ic-sos.webp" alt=""><span class="mr-txt"><b>SOS e emergência</b><span>112 e a sua posição exata</span></span><span class="chev">›</span></button>
+                <button class="menu-row" type="button" data-go="acidente"><img loading="lazy" src="img/ic-acidente.webp" alt=""><span class="mr-txt"><b>Acidente: o que fazer</b><span>Passo a passo com as regras do país</span></span><span class="chev">›</span></button>
                 <button class="menu-row" type="button" data-go="alertas"><img loading="lazy" src="img/ic-alertas.webp" alt=""><span class="mr-txt"><b>Alertas e radares</b><span>Avisos na via e radares ligados</span></span><span class="chev">›</span></button>
+                <div class="menu-group">App</div>
+                <button class="menu-row" type="button" data-go="ajuda"><img loading="lazy" src="img/ic-ajuda.webp" alt=""><span class="mr-txt"><b>Dúvidas e assistente</b><span>Regras, multas e o Robô AVENTOR</span></span><span class="chev">›</span></button>
               </div>
             </nav>
             <div class="sheet" id="sheet-marcar" role="dialog" aria-label="Marcar na via">
@@ -773,9 +784,9 @@ section[id],.final{scroll-margin-top:62px}
           <p>Altura, largura, comprimento, peso e eixos entram no cálculo. A via proibida some da rota antes de você chegar nela.</p>
         </article>
         <article class="reveal">
-          <div class="num"><span data-count="15">15</span> países</div>
-          <h3>A Europa inteira no bolso. Sem internet.</h3>
-          <p>Baixe os países antes de sair. Mapa, rota e busca seguem funcionando no túnel, na serra e do outro lado da fronteira.</p>
+          <div class="num"><span data-count="200" data-suffix="+">200+</span> mapas</div>
+          <h3>Da Europa ao Brasil. Sem internet.</h3>
+          <p>São mais de 200 países e territórios para baixar antes de sair, com o Brasil dividido em 5 regiões. Mapa, rota e busca seguem funcionando no túnel, na serra e do outro lado da fronteira.</p>
         </article>
         <article class="reveal">
           <div class="num"><span data-count="40" data-suffix="+">40+</span> idiomas</div>
@@ -812,7 +823,9 @@ section[id],.final{scroll-margin-top:62px}
       <div class="fgrid">
         <button class="fcard" type="button" data-abrir="alertas"><img src="img/ic-alertas.webp" alt="" width="56" height="56" loading="lazy"><b>Alertas e radares</b><span>Obra, gelo, polícia e radar, marcados por quem está na via.</span></button>
         <button class="fcard" type="button" data-abrir="sos"><img src="img/ic-sos.webp" alt="" width="56" height="56" loading="lazy"><b>SOS e emergência</b><span>Um toque para o 112, já com a sua posição.</span></button>
-        <button class="fcard" type="button" data-abrir="viagem"><img src="img/documentos.webp" alt="" width="56" height="56" loading="lazy"><b>Viagem internacional</b><span>Documentos, aparelhos de pedágio e fronteiras por país.</span></button>
+        <button class="fcard" type="button" data-abrir="acidente"><img src="img/ic-acidente.webp" alt="" width="56" height="56" loading="lazy"><b>Acidente: o que fazer</b><span>Passo a passo na hora, com as regras do país.</span></button>
+        <button class="fcard" type="button" data-abrir="ajuda"><img src="img/ic-ajuda.webp" alt="" width="56" height="56" loading="lazy"><b>Robô AVENTOR</b><span>Tire dúvidas de transporte por voz ou por escrito.</span></button>
+        <button class="fcard" type="button" data-abrir="viagem"><img src="img/documentos.webp" alt="" width="56" height="56" loading="lazy"><b>Viagem internacional</b><span>Documentos e aparelhos de pedágio por país, e frases traduzidas.</span></button>
         <button class="fcard" type="button" data-abrir="carga"><img src="img/ic-carga.webp" alt="" width="56" height="56" loading="lazy"><b>Carga e empresas</b><span>CMR campo a campo e a ficha de cada empresa.</span></button>
         <button class="fcard" type="button" data-abrir="ganhos"><img src="img/ic-ganhos.webp" alt="" width="56" height="56" loading="lazy"><b>Ganhos e gastos</b><span>Diárias, km e recibos com foto.</span></button>
         <button class="fcard" type="button" data-abrir="amigos"><img src="img/ic-amigos.webp" alt="" width="56" height="56" loading="lazy"><b>Amigos</b><span>Quem está na estrada, com a permissão de cada um.</span></button>
@@ -827,7 +840,7 @@ section[id],.final{scroll-margin-top:62px}
       <div class="faq">
         <details><summary>Quanto custa?</summary><p>É grátis durante o período de lançamento.</p></details>
         <details><summary>Em quais aparelhos funciona?</summary><p>Android e tablet no lançamento. Android Auto, iPhone, iPad e CarPlay vêm depois.</p></details>
-        <details><summary>Funciona sem internet?</summary><p>Sim. Mapa, rota de caminhão e busca funcionam com os mapas baixados, em 15 países. Trânsito e radares novos precisam de internet.</p></details>
+        <details><summary>Funciona sem internet?</summary><p>Sim. Mapa, rota de caminhão e busca funcionam com os mapas baixados. Há mapas de mais de 200 países e territórios, incluindo toda a Europa e o Brasil. Baixe no Wi-Fi antes de sair. Trânsito e radares novos precisam de internet.</p></details>
         <details><summary>Preciso de um tacógrafo com Bluetooth?</summary><p>Não. O GPS funciona sem tacógrafo. Para ver os tempos de direção, conecte um tacógrafo com Bluetooth compatível ou baixe os dados do cartão por USB.</p></details>
         <details><summary>Serve para outros veículos?</summary><p>Sim. Além de caminhão, há perfil de motorhome, ônibus, furgão, carro e moto.</p></details>
       </div>
@@ -888,14 +901,16 @@ section[id],.final{scroll-margin-top:62px}
     'rota':['Rota','607 km. Duas pausas. Zero improviso.','Algeciras até Portugal, com as 2 pausas de 45 minutos já descontadas do caminho. Toque em “Simular” e veja.'],
     'navegacao':['Navegação','Quatro estilos de mapa. A rota é a mesma.','Em Lisboa, a 700 metros da Ponte Vasco da Gama: placa da via, limite de 80, combustível, descanso e o tempo de direção — tudo na mesma tela. Toque nas camadas e troque o estilo.'],
     'rota-e-mapa':['Menu · Rota e mapa','Trânsito, balsa e fronteira em um lugar só.','Acidentes, filas, travessias e mapas para usar sem internet. Toque em “Mapas offline”.'],
-    'mapas-offline':['Menu · Mapas sem internet','A Europa inteira no bolso. Sem internet.','Baixe os países antes de sair: a rota de caminhão funciona sem internet em 15 países, também cruzando fronteiras.'],
+    'mapas-offline':['Menu · Mapas sem internet','Da Europa ao Brasil. Sem internet.','Procure o país, baixe no Wi-Fi e pronto: mapa, busca e rota de caminhão seguem funcionando sem sinal.'],
     'perfil-veiculo':['Menu · Perfil do veículo','A rota nasce das medidas do seu caminhão.','Carreta de 5 eixos, 16,5 m de comprimento. É com essas medidas — não com as de um carro — que a rota nasce.'],
     'tacografo':['Menu · Tacógrafo','Ele avisa antes da multa.','Enquanto você dirige, ele conta o seu tempo: pausa de 45 minutos, direção do dia e da semana, UE 561/2006.'],
     'alertas':['Menu · Alertas e radares','Quem viu, marcou. Quem vem atrás, sabe.','Obra, gelo, polícia, radar: o aviso chega antes da curva, não depois dela.'],
     'sos':['Menu · SOS','Longe de casa, nunca sozinho.','Um toque para o 112 já com a sua posição exata.'],
+    'acidente':['Menu · Acidente','Na hora do susto, ele diz o próximo passo.','Sinalizar, ligar, fotografar e preencher a ficha, com as regras do país onde você está.'],
+    'ajuda':['Menu · Dúvidas e assistente','Pergunte ao robô da estrada.','Tempos de direção, multas, pesos, velocidades e documentos. O Robô AVENTOR responde por escrito e em voz alta.'],
     'viagem':['Menu · Viagem internacional','Cada país fala uma língua. Ele traduz.','Documentos, aparelhos de pedágio e mensagens prontas para falar com a empresa em qualquer língua.'],
     'carga':['Menu · Carga e empresas','Documentos da carga sempre à mão.','Documentos da carga, CMR campo a campo e a ficha de cada empresa.'],
-    'ganhos':['Menu · Ganhos e gastos','Quanto sobrou da viagem?','Diárias, km, extras e recibos com foto — o fechamento do mês sem planilha.'],
+    'ganhos':['Menu · Ganhos e gastos','Quanto sobrou da viagem?','Diárias, km, extras e recibos com foto, separados por período. Sem planilha.'],
     'amigos':['Menu · Amigos','A estrada é menos longa acompanhado.','Veja os amigos no mapa e combine a pausa no mesmo estacionamento.']
   };
   var toastTimer=null;
@@ -961,7 +976,7 @@ section[id],.final{scroll-margin-top:62px}
     if(name==='mapa'){stack=['mapa'];go('mapa','fade');return;}
     stack.push(name);go(name,'push');
   }
-  var INTERNAS=['rota-e-mapa','mapas-offline','perfil-veiculo','tacografo','alertas','sos','viagem','carga','ganhos','amigos'];
+  var INTERNAS=['acidente','ajuda','rota-e-mapa','mapas-offline','perfil-veiculo','tacografo','alertas','sos','viagem','carga','ganhos','amigos'];
   function back(){
     if(stack.length>1){
       var saiu=stack.pop();
