@@ -1,5 +1,5 @@
 {
   "private": true,
-  "scripts": { "montar": "esbuild fonte/viagem.js --bundle --minify --format=iife --target=es2020 --outfile=site.js" },
+  "scripts": { "montar": "esbuild fonte/app.js --bundle --minify --format=iife --target=es2020 --outfile=site.js" },
   "dependencies": { "three": "0.188.0", "esbuild": "0.28.2" }
 }
