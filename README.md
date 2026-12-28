@@ -1,9 +1,8 @@
 # AVENTOR GPS: site oficial
 
-Página estática (HTML, CSS e JavaScript), sem etapa de montagem.
+Uma viagem em 3D: a pessoa rola a tela e dirige o caminhão pela linha de luz da rota.
 
-- `index.html`: textos e seções
-- `estilo.css`: visual
-- `site.js`: animações. O link do botão "Baixar grátis" fica em `LINK_DOWNLOAD`, no começo do arquivo; vazio mostra "Em breve".
-- `v/`: mapa em movimento, gravado com os estilos e o mapa offline do app (dados © OpenStreetMap)
-- `img/`: ícones e imagens do app v0.104
+- `index.html` e `estilo.css`: textos e visual
+- `fonte/mundo.js`: estrada, ponte, túnel, parada, céu e caminhão
+- `fonte/viagem.js`: rolagem, câmera, buzina e link do botão (`LINK_DOWNLOAD`)
+- `site.js`: arquivo pronto, gerado por `npm install && npm run montar`
