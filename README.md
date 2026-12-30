@@ -10,4 +10,4 @@ O mapa do aplicativo sai da tela do celular e vira uma cidade em 3D, com rota, a
 - `gps.mp4`: o aplicativo v0.111 de verdade navegando em Paris, gravado quadro a quadro
 - `site.js`: arquivo pronto, gerado por `npm install && npm run montar`
 
-Versões guardadas: `viagem-3d` (estrada) e o histórico da `main` (blocos).
+Versões guardadas: `viagem-3d` (estrada) e `blocos-3d` (blocos de luz, no ar até 30/12/2026).
