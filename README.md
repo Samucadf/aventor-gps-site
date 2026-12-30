@@ -6,7 +6,7 @@ O mapa do aplicativo sai da tela do celular e vira uma cidade em 3D, com rota, a
 - `fonte/app.js`: rolagem, câmera, hora do dia, avisos, buzina, robô e link do botão (`LINK_DOWNLOAD`)
 - `fonte/cidade.js`: ruas, prédios, árvores e monumentos
 - `fonte/robo.js`: a cara animada do robô, a mesma do aplicativo (v0.111)
-- `paris.bin`: ruas e prédios tirados do mapa do aplicativo (© OpenStreetMap), gerado por `fonte/mapa/`
+- `paris.js`: ruas e prédios tirados do mapa do aplicativo (© OpenStreetMap), gerado por `fonte/mapa/`
 - `gps.mp4`: o aplicativo v0.111 de verdade navegando em Paris, gravado quadro a quadro
 - `site.js`: arquivo pronto, gerado por `npm install && npm run montar`
 
