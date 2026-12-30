@@ -1,11 +1,12 @@
 # AVENTOR GPS: site oficial
 
-Três mil blocos de luz formam uma cidade real, o disco do tacógrafo, o globo dos mapas offline e a tela do app.
+O mapa do aplicativo sai da tela do celular e vira uma cidade em 3D, com rota, avisos, amigo, tacógrafo e o Robô AVENTOR.
 
 - `index.html` e `estilo.css`: textos e visual
-- `fonte/pecas.js`: os blocos, a cidade, as rotas e o céu
-- `fonte/app.js`: rolagem, câmera, disco, buzina e link do botão (`LINK_DOWNLOAD`)
-- `fonte/dados.json`: prédios, ruas e rotas de São Paulo (© OpenStreetMap) e pontos do globo (Natural Earth)
+- `fonte/app.js`: rolagem, câmera, hora do dia, avisos, buzina, robô e link do botão (`LINK_DOWNLOAD`)
+- `fonte/cidade.js`: ruas, prédios, árvores e monumentos
+- `fonte/robo.js`: a cara animada do robô, a mesma do aplicativo (v0.111)
+- `paris.bin`: ruas e prédios tirados do mapa do aplicativo (© OpenStreetMap), gerado por `fonte/mapa/`
 - `site.js`: arquivo pronto, gerado por `npm install && npm run montar`
 
-A versão anterior, da estrada em 3D, está guardada na ramificação `viagem-3d`.
+Versões guardadas: `viagem-3d` (estrada) e o histórico da `main` (blocos).
